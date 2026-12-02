@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "extensions": [
+    {
+      "name": "grok",
+      "description": "Grok on your own X account through the subscription proxy. gatto -e grok, a device code the first time.",
+      "licence": "GPL-3.0",
+      "api": 10,
+      "sha256": "4645aa217e7cbebb3729baa27f3f1899841b821043b4a6fbd6c3d324bc57027b"
+    },
+    {
+      "name": "openai",
+      "description": "ChatGPT on your own account through the Codex backend. gatto -e openai, a device code the first time.",
+      "licence": "GPL-3.0",
+      "api": 10,
+      "sha256": "2014c7eba740f5890a3c8828bdd2da645ac1dd263ac6d13ef500b635bc38c43a"
+    }
+  ]
+}
